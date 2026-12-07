@@ -1,0 +1,451 @@
+Blender 5.3.0 | TEST_MODU=False | motor=WORKBENCH
+hurda.stl: 4 kabuk bulundu, 3 parça simüle edilecek (1 küçük döküntü kabuk yok sayıldı, alan < 2.0 cm²)
+  Hurda_1: alan=3611 cm², yüzey, kütle=2.83 kg, konveks hücre=957
+  Hurda_2: alan=735 cm², yüzey, kütle=0.58 kg, konveks hücre=12
+  Hurda_3: alan=694 cm², yüzey, kütle=0.54 kg, konveks hücre=184
+Başlangıç girişimi (interference) kontrolü:
+  Hurda_1: başlangıçta kalıpla kesişen konveks hücre = 0/957
+  Hurda_2: başlangıçta kalıpla kesişen konveks hücre = 0/12
+  Hurda_3: başlangıçta kalıpla kesişen konveks hücre = 0/184
+3B çarpışma simülasyonu hesaplanıyor...
+bake: frame 1 :: 105
+bake: frame 2 :: 105
+bake: frame 3 :: 105
+bake: frame 4 :: 105
+bake: frame 5 :: 105
+bake: frame 6 :: 105
+bake: frame 7 :: 105
+bake: frame 8 :: 105
+bake: frame 9 :: 105
+bake: frame 10 :: 105
+bake: frame 11 :: 105
+bake: frame 12 :: 105
+bake: frame 13 :: 105
+bake: frame 14 :: 105
+bake: frame 15 :: 105
+bake: frame 16 :: 105
+bake: frame 17 :: 105
+bake: frame 18 :: 105
+bake: frame 19 :: 105
+bake: frame 20 :: 105
+bake: frame 21 :: 105
+bake: frame 22 :: 105
+bake: frame 23 :: 105
+bake: frame 24 :: 105
+bake: frame 25 :: 105
+bake: frame 26 :: 105
+bake: frame 27 :: 105
+bake: frame 28 :: 105
+bake: frame 29 :: 105
+bake: frame 30 :: 105
+bake: frame 31 :: 105
+bake: frame 32 :: 105
+bake: frame 33 :: 105
+bake: frame 34 :: 105
+bake: frame 35 :: 105
+bake: frame 36 :: 105
+bake: frame 37 :: 105
+bake: frame 38 :: 105
+bake: frame 39 :: 105
+bake: frame 40 :: 105
+bake: frame 41 :: 105
+bake: frame 42 :: 105
+bake: frame 43 :: 105
+bake: frame 44 :: 105
+bake: frame 45 :: 105
+bake: frame 46 :: 105
+bake: frame 47 :: 105
+bake: frame 48 :: 105
+bake: frame 49 :: 105
+bake: frame 50 :: 105
+bake: frame 51 :: 105
+bake: frame 52 :: 105
+bake: frame 53 :: 105
+bake: frame 54 :: 105
+bake: frame 55 :: 105
+bake: frame 56 :: 105
+bake: frame 57 :: 105
+bake: frame 58 :: 105
+bake: frame 59 :: 105
+bake: frame 60 :: 105
+bake: frame 61 :: 105
+bake: frame 62 :: 105
+bake: frame 63 :: 105
+bake: frame 64 :: 105
+bake: frame 65 :: 105
+bake: frame 66 :: 105
+bake: frame 67 :: 105
+bake: frame 68 :: 105
+bake: frame 69 :: 105
+bake: frame 70 :: 105
+bake: frame 71 :: 105
+bake: frame 72 :: 105
+bake: frame 73 :: 105
+bake: frame 74 :: 105
+bake: frame 75 :: 105
+bake: frame 76 :: 105
+bake: frame 77 :: 105
+bake: frame 78 :: 105
+bake: frame 79 :: 105
+bake: frame 80 :: 105
+bake: frame 81 :: 105
+bake: frame 82 :: 105
+bake: frame 83 :: 105
+bake: frame 84 :: 105
+bake: frame 85 :: 105
+bake: frame 86 :: 105
+bake: frame 87 :: 105
+bake: frame 88 :: 105
+bake: frame 89 :: 105
+bake: frame 90 :: 105
+bake: frame 91 :: 105
+bake: frame 92 :: 105
+bake: frame 93 :: 105
+bake: frame 94 :: 105
+bake: frame 95 :: 105
+bake: frame 96 :: 105
+bake: frame 97 :: 105
+bake: frame 98 :: 105
+bake: frame 99 :: 105
+bake: frame 100 :: 105
+bake: frame 101 :: 105
+bake: frame 102 :: 105
+bake: frame 103 :: 105
+bake: frame 104 :: 105
+bake: frame 105 :: 105
+Fizik bake süresi: 42.3 sn
+----------------------------------------------------------------------
+SİMÜLASYON SONUÇLARI (parça bazında)
+[Hurda_1] ilk konum (mm) = (381, -11, -36)  son konum (mm) = (391, -16, -78)
+[Hurda_1] max hız = 0.67 m/s, son hız = 0.001 m/s
+[Hurda_1] TAKILDI (kalıp alanında durdu): 0.33 sn'de (kare 11), durma konumu (mm) = (389, -18, -66); durmadan önceki hız 0.258 m/s; toplam düşüş 42 mm
+[Hurda_2] ilk konum (mm) = (423, 0, 26)  son konum (mm) = (414, 1, -430)
+[Hurda_2] max hız = 2.63 m/s, son hız = 0.013 m/s
+[Hurda_2] TAKILDI (kalıp alanında durdu): 0.57 sn'de (kare 18), durma konumu (mm) = (419, 0, -431); durmadan önceki hız 0.420 m/s; toplam düşüş 456 mm
+[Hurda_3] ilk konum (mm) = (-815, 28, -104)  son konum (mm) = (-839, 27, -172)
+[Hurda_3] max hız = 0.82 m/s, son hız = 0.000 m/s
+[Hurda_3] TAKILDI (kalıp alanında durdu): 0.47 sn'de (kare 15), durma konumu (mm) = (-839, 27, -172); durmadan önceki hız 0.087 m/s; toplam düşüş 69 mm
+----------------------------------------------------------------------
+03:07.423  gpu.vulkan       | WARNING Unable to initialize a Vulkan 1.1 instance.
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+EGL Error (0x3009): EGL_BAD_MATCH: Arguments are inconsistent (for example, a valid context requires buffers not supplied by a valid surface).
+03:08.655  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0001.png'
+03:09.530  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0002.png'
+03:10.316  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0003.png'
+03:11.122  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0004.png'
+03:11.950  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0005.png'
+03:12.738  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0006.png'
+03:13.586  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0007.png'
+03:14.410  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0008.png'
+03:15.333  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0009.png'
+03:16.124  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0010.png'
+03:17.018  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0011.png'
+03:17.819  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0012.png'
+03:18.670  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0013.png'
+03:19.470  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0014.png'
+03:20.285  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0015.png'
+03:21.108  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0016.png'
+03:21.957  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0017.png'
+03:22.826  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0018.png'
+03:23.675  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0019.png'
+03:24.502  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0020.png'
+03:25.353  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0021.png'
+03:26.154  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0022.png'
+03:26.931  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0023.png'
+03:27.739  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0024.png'
+03:28.564  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0025.png'
+03:29.503  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0026.png'
+03:30.394  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0027.png'
+03:31.234  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0028.png'
+03:32.113  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0029.png'
+03:32.976  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0030.png'
+03:33.883  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0031.png'
+03:34.855  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0032.png'
+03:35.725  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0033.png'
+03:36.578  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0034.png'
+03:37.395  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0035.png'
+03:38.219  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0036.png'
+03:39.049  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0037.png'
+03:39.900  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0038.png'
+03:40.732  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0039.png'
+03:41.633  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0040.png'
+03:42.496  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0041.png'
+03:43.415  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0042.png'
+03:44.232  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0043.png'
+03:45.112  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0044.png'
+03:45.966  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0045.png'
+03:46.862  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0046.png'
+03:47.776  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0047.png'
+03:48.595  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0048.png'
+03:49.421  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0049.png'
+03:50.270  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0050.png'
+03:51.089  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0051.png'
+03:51.936  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0052.png'
+03:52.760  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0053.png'
+03:53.579  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0054.png'
+03:54.380  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0055.png'
+03:55.242  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0056.png'
+03:56.083  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0057.png'
+03:56.943  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0058.png'
+03:57.781  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0059.png'
+03:58.694  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0060.png'
+03:59.527  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0061.png'
+04:00.377  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0062.png'
+04:01.211  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0063.png'
+04:02.106  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0064.png'
+04:02.945  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0065.png'
+04:03.739  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0066.png'
+04:04.594  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0067.png'
+04:05.427  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0068.png'
+04:06.247  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0069.png'
+04:07.110  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0070.png'
+04:07.943  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0071.png'
+04:08.823  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0072.png'
+04:09.695  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0073.png'
+04:10.655  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0074.png'
+04:11.516  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0075.png'
+04:12.308  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0076.png'
+04:13.198  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0077.png'
+04:14.064  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0078.png'
+04:14.895  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0079.png'
+04:15.743  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0080.png'
+04:16.647  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0081.png'
+04:17.499  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0082.png'
+04:18.365  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0083.png'
+04:19.193  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0084.png'
+04:19.985  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0085.png'
+04:20.781  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0086.png'
+04:21.629  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0087.png'
+04:22.493  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0088.png'
+04:23.257  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0089.png'
+04:24.100  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0090.png'
+04:24.969  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0091.png'
+04:25.826  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0092.png'
+04:26.621  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0093.png'
+04:27.446  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0094.png'
+04:28.231  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0095.png'
+04:29.036  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0096.png'
+04:29.859  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0097.png'
+04:30.672  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0098.png'
+04:31.476  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0099.png'
+04:32.328  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0100.png'
+04:33.127  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0101.png'
+04:33.945  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0102.png'
+04:34.783  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0103.png'
+04:35.635  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0104.png'
+04:36.445  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/orto/frame_0105.png'
+04:37.098  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0001.png'
+04:37.537  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0002.png'
+04:37.966  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0003.png'
+04:38.452  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0004.png'
+04:38.893  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0005.png'
+04:39.367  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0006.png'
+04:39.863  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0007.png'
+04:40.320  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0008.png'
+04:40.774  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0009.png'
+04:41.224  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0010.png'
+04:41.712  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0011.png'
+04:42.176  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0012.png'
+04:42.636  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0013.png'
+04:43.065  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0014.png'
+04:43.562  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0015.png'
+04:44.039  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0016.png'
+04:44.488  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0017.png'
+04:44.927  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0018.png'
+04:45.361  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0019.png'
+04:45.778  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0020.png'
+04:46.222  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0021.png'
+04:46.637  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0022.png'
+04:47.049  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0023.png'
+04:47.518  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0024.png'
+04:48.032  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0025.png'
+04:48.458  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0026.png'
+04:48.861  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0027.png'
+04:49.305  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0028.png'
+04:49.738  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0029.png'
+04:50.174  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0030.png'
+04:50.617  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0031.png'
+04:51.082  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0032.png'
+04:51.564  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0033.png'
+04:52.005  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0034.png'
+04:52.424  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0035.png'
+04:52.877  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0036.png'
+04:53.359  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0037.png'
+04:53.810  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0038.png'
+04:54.221  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0039.png'
+04:54.637  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0040.png'
+04:55.062  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0041.png'
+04:55.472  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0042.png'
+04:55.900  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0043.png'
+04:56.337  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0044.png'
+04:56.769  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0045.png'
+04:57.175  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0046.png'
+04:57.607  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0047.png'
+04:58.036  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0048.png'
+04:58.469  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0049.png'
+04:58.954  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0050.png'
+04:59.424  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0051.png'
+04:59.853  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0052.png'
+05:00.305  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0053.png'
+05:00.751  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0054.png'
+05:01.176  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0055.png'
+05:01.631  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0056.png'
+05:02.064  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0057.png'
+05:02.530  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0058.png'
+05:03.014  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0059.png'
+05:03.450  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0060.png'
+05:03.910  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0061.png'
+05:04.332  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0062.png'
+05:04.815  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0063.png'
+05:05.257  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0064.png'
+05:05.696  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0065.png'
+05:06.100  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0066.png'
+05:06.511  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0067.png'
+05:06.991  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0068.png'
+05:07.424  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0069.png'
+05:07.830  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0070.png'
+05:08.242  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0071.png'
+05:08.658  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0072.png'
+05:09.088  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0073.png'
+05:09.523  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0074.png'
+05:09.960  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0075.png'
+05:10.388  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0076.png'
+05:10.828  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0077.png'
+05:11.277  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0078.png'
+05:11.709  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0079.png'
+05:12.128  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0080.png'
+05:12.564  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0081.png'
+05:12.982  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0082.png'
+05:13.413  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0083.png'
+05:13.843  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0084.png'
+05:14.280  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0085.png'
+05:14.712  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0086.png'
+05:15.125  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0087.png'
+05:15.565  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0088.png'
+05:16.014  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0089.png'
+05:16.455  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0090.png'
+05:16.910  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0091.png'
+05:17.348  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0092.png'
+05:17.765  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0093.png'
+05:18.219  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0094.png'
+05:18.644  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0095.png'
+05:19.103  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0096.png'
+05:19.512  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0097.png'
+05:19.924  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0098.png'
+05:20.340  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0099.png'
+05:20.767  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0100.png'
+05:21.193  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0101.png'
+05:21.657  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0102.png'
+05:22.142  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0103.png'
+05:22.670  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0104.png'
+05:23.130  render           | Saved: '/tmp/claude-0/s/911020740360/scratchpad/w/cikti/izo/frame_0105.png'
+Kare render süresi: 135.8 sn
+MP4 video birleştiriliyor: /tmp/claude-0/s/911020740360/scratchpad/w/cikti/hurda_analiz_cikti.mp4
+05:23.314  render           | Video append frame 1
+05:23.408  render           | Video append frame 2
+05:23.497  render           | Video append frame 3
+05:23.586  render           | Video append frame 4
+05:23.675  render           | Video append frame 5
+05:23.766  render           | Video append frame 6
+05:23.859  render           | Video append frame 7
+05:23.947  render           | Video append frame 8
+05:24.033  render           | Video append frame 9
+05:24.119  render           | Video append frame 10
+05:24.207  render           | Video append frame 11
+05:24.296  render           | Video append frame 12
+05:24.389  render           | Video append frame 13
+05:24.478  render           | Video append frame 14
+05:24.565  render           | Video append frame 15
+05:24.651  render           | Video append frame 16
+05:24.737  render           | Video append frame 17
+05:24.828  render           | Video append frame 18
+05:24.928  render           | Video append frame 19
+05:25.015  render           | Video append frame 20
+05:25.112  render           | Video append frame 21
+05:25.228  render           | Video append frame 22
+05:25.336  render           | Video append frame 23
+05:25.425  render           | Video append frame 24
+05:25.510  render           | Video append frame 25
+05:25.604  render           | Video append frame 26
+05:25.700  render           | Video append frame 27
+05:25.810  render           | Video append frame 28
+05:25.908  render           | Video append frame 29
+05:25.991  render           | Video append frame 30
+05:26.083  render           | Video append frame 31
+05:26.176  render           | Video append frame 32
+05:26.272  render           | Video append frame 33
+05:26.354  render           | Video append frame 34
+05:26.442  render           | Video append frame 35
+05:26.529  render           | Video append frame 36
+05:26.612  render           | Video append frame 37
+05:26.707  render           | Video append frame 38
+05:26.803  render           | Video append frame 39
+05:26.907  render           | Video append frame 40
+05:27.012  render           | Video append frame 41
+05:27.118  render           | Video append frame 42
+05:27.228  render           | Video append frame 43
+05:27.342  render           | Video append frame 44
+05:27.451  render           | Video append frame 45
+05:27.556  render           | Video append frame 46
+05:27.659  render           | Video append frame 47
+05:27.756  render           | Video append frame 48
+05:27.856  render           | Video append frame 49
+05:27.959  render           | Video append frame 50
+05:28.056  render           | Video append frame 51
+05:28.181  render           | Video append frame 52
+05:28.305  render           | Video append frame 53
+05:28.403  render           | Video append frame 54
+05:28.504  render           | Video append frame 55
+05:28.591  render           | Video append frame 56
+05:28.679  render           | Video append frame 57
+05:28.782  render           | Video append frame 58
+05:28.871  render           | Video append frame 59
+05:28.959  render           | Video append frame 60
+05:29.046  render           | Video append frame 61
+05:29.132  render           | Video append frame 62
+05:29.217  render           | Video append frame 63
+05:29.306  render           | Video append frame 64
+05:29.390  render           | Video append frame 65
+05:29.477  render           | Video append frame 66
+05:29.579  render           | Video append frame 67
+05:29.670  render           | Video append frame 68
+05:29.762  render           | Video append frame 69
+05:29.904  render           | Video append frame 70
+05:29.978  render           | Video append frame 71
+05:30.056  render           | Video append frame 72
+05:30.133  render           | Video append frame 73
+05:30.212  render           | Video append frame 74
+05:30.298  render           | Video append frame 75
+05:30.399  render           | Video append frame 76
+05:30.491  render           | Video append frame 77
+05:30.574  render           | Video append frame 78
+05:30.656  render           | Video append frame 79
+05:30.738  render           | Video append frame 80
+05:30.820  render           | Video append frame 81
+05:30.906  render           | Video append frame 82
+05:30.983  render           | Video append frame 83
+05:31.080  render           | Video append frame 84
+05:31.160  render           | Video append frame 85
+05:31.244  render           | Video append frame 86
+05:31.322  render           | Video append frame 87
+05:31.401  render           | Video append frame 88
+05:31.486  render           | Video append frame 89
+05:31.574  render           | Video append frame 90
+05:31.663  render           | Video append frame 91
+05:31.748  render           | Video append frame 92
+05:31.839  render           | Video append frame 93
+05:31.939  render           | Video append frame 94
+05:32.100  render           | Video append frame 95
+05:32.207  render           | Video append frame 96
+05:32.289  render           | Video append frame 97
+05:32.373  render           | Video append frame 98
+05:32.454  render           | Video append frame 99
+05:32.539  render           | Video append frame 100
+05:32.623  render           | Video append frame 101
+05:32.706  render           | Video append frame 102
+05:32.793  render           | Video append frame 103
+05:32.882  render           | Video append frame 104
+05:32.985  render           | Video append frame 105
+MP4: /tmp/claude-0/s/911020740360/scratchpad/w/cikti/hurda_analiz_cikti.mp4 (1.55 MB)
+Tamamlandı! Toplam süre 332.9 sn
